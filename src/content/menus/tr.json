@@ -1,0 +1,438 @@
+{
+  "header": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Koltuk Yıkama",
+          "href": "/services/koltuk-yikama/"
+        },
+        {
+          "label": "Deri Bakımı",
+          "href": "/services/deri-bakimi/"
+        },
+        {
+          "label": "Cila ve Parlatma",
+          "href": "/services/cila-ve-parlatma/"
+        },
+        {
+          "label": "Boya Koruma",
+          "href": "/services/boya-koruma/"
+        },
+        {
+          "label": "Alt ve Çamurluk Yıkama",
+          "href": "/services/alt-ve-camurluk-yikama/"
+        },
+        {
+          "label": "Havalandırma ve Gösterge Temizliği",
+          "href": "/services/havalandirma-ve-gosterge-temizligi/"
+        },
+        {
+          "label": "Jant ve Lastik Temizliği",
+          "href": "/services/jant-ve-lastik-temizligi/"
+        },
+        {
+          "label": "İç Temizlik",
+          "href": "/services/ic-temizlik/"
+        },
+        {
+          "label": "Dış El Yıkama",
+          "href": "/services/dis-el-yikama/"
+        },
+        {
+          "label": "Halı ve Paspas Şampuanlama",
+          "href": "/services/hali-ve-paspas-sampuanlama/"
+        },
+        {
+          "label": "Seramik Kaplama",
+          "href": "/services/seramik-kaplama/"
+        }
+      ]
+    },
+    {
+      "label": "Onarımlar ve Kurulumlar",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Koltuk Yıkama",
+          "href": "/services/koltuk-yikama/",
+          "children": [
+            {
+              "label": "Süpürme",
+              "href": "/services/koltuk-yikama/#supurme"
+            },
+            {
+              "label": "Leke çıkarma",
+              "href": "/services/koltuk-yikama/#leke-cikarma"
+            },
+            {
+              "label": "Şampuanlama",
+              "href": "/services/koltuk-yikama/#sampuanlama"
+            },
+            {
+              "label": "Su çekme",
+              "href": "/services/koltuk-yikama/#su-cekme"
+            },
+            {
+              "label": "Kurutma",
+              "href": "/services/koltuk-yikama/#kurutma"
+            },
+            {
+              "label": "Koku giderme",
+              "href": "/services/koltuk-yikama/#koku-giderme"
+            }
+          ]
+        },
+        {
+          "label": "Deri Bakımı",
+          "href": "/services/deri-bakimi/",
+          "children": [
+            {
+              "label": "Deri temizliği",
+              "href": "/services/deri-bakimi/#deri-temizligi"
+            },
+            {
+              "label": "Kir sökme",
+              "href": "/services/deri-bakimi/#kir-sokme"
+            },
+            {
+              "label": "Besleyici bakım",
+              "href": "/services/deri-bakimi/#besleyici-bakim"
+            },
+            {
+              "label": "Renk koruma",
+              "href": "/services/deri-bakimi/#renk-koruma"
+            },
+            {
+              "label": "Kurutma",
+              "href": "/services/deri-bakimi/#kurutma"
+            },
+            {
+              "label": "Kontrol",
+              "href": "/services/deri-bakimi/#kontrol"
+            }
+          ]
+        },
+        {
+          "label": "Cila ve Parlatma",
+          "href": "/services/cila-ve-parlatma/",
+          "children": [
+            {
+              "label": "Yüzey inceleme",
+              "href": "/services/cila-ve-parlatma/#yuzey-inceleme"
+            },
+            {
+              "label": "Hafif çizik kontrolü",
+              "href": "/services/cila-ve-parlatma/#hafif-cizik-kontrolu"
+            },
+            {
+              "label": "Makine cila",
+              "href": "/services/cila-ve-parlatma/#makine-cila"
+            },
+            {
+              "label": "El cila",
+              "href": "/services/cila-ve-parlatma/#el-cila"
+            },
+            {
+              "label": "Parlatma",
+              "href": "/services/cila-ve-parlatma/#parlatma"
+            },
+            {
+              "label": "Son kontrol",
+              "href": "/services/cila-ve-parlatma/#son-kontrol"
+            }
+          ]
+        },
+        {
+          "label": "Boya Koruma",
+          "href": "/services/boya-koruma/",
+          "children": [
+            {
+              "label": "Yüzey hazırlığı",
+              "href": "/services/boya-koruma/#yuzey-hazirligi"
+            },
+            {
+              "label": "Kil temizliği",
+              "href": "/services/boya-koruma/#kil-temizligi"
+            },
+            {
+              "label": "Koruma uygulaması",
+              "href": "/services/boya-koruma/#koruma-uygulamasi"
+            },
+            {
+              "label": "Parlatma",
+              "href": "/services/boya-koruma/#parlatma"
+            },
+            {
+              "label": "Su itme kontrolü",
+              "href": "/services/boya-koruma/#su-itme-kontrolu"
+            },
+            {
+              "label": "Bakım önerisi",
+              "href": "/services/boya-koruma/#bakim-onerisi"
+            }
+          ]
+        },
+        {
+          "label": "Alt ve Çamurluk Yıkama",
+          "href": "/services/alt-ve-camurluk-yikama/",
+          "children": [
+            {
+              "label": "Çamurluk içi",
+              "href": "/services/alt-ve-camurluk-yikama/#camurluk-ici"
+            },
+            {
+              "label": "Alt takım durulama",
+              "href": "/services/alt-ve-camurluk-yikama/#alt-takim-durulama"
+            },
+            {
+              "label": "Tuz temizliği",
+              "href": "/services/alt-ve-camurluk-yikama/#tuz-temizligi"
+            },
+            {
+              "label": "Çamur sökme",
+              "href": "/services/alt-ve-camurluk-yikama/#camur-sokme"
+            },
+            {
+              "label": "Kurutma",
+              "href": "/services/alt-ve-camurluk-yikama/#kurutma"
+            },
+            {
+              "label": "Kontrol",
+              "href": "/services/alt-ve-camurluk-yikama/#kontrol"
+            }
+          ]
+        },
+        {
+          "label": "Havalandırma ve Gösterge Temizliği",
+          "href": "/services/havalandirma-ve-gosterge-temizligi/",
+          "children": [
+            {
+              "label": "Havalandırma Izgarası",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#havalandirma-izgarasi"
+            },
+            {
+              "label": "Gösterge Paneli",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#gosterge-paneli"
+            },
+            {
+              "label": "Konsol Temizliği",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#konsol-temizligi"
+            },
+            {
+              "label": "Cam İçi",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#cam-ici"
+            },
+            {
+              "label": "Detay Fırçası",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#detay-fircasi"
+            },
+            {
+              "label": "Hava Üfleme",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#hava-ufleme"
+            }
+          ]
+        },
+        {
+          "label": "Jant ve Lastik Temizliği",
+          "href": "/services/jant-ve-lastik-temizligi/",
+          "children": [
+            {
+              "label": "Jant yıkama",
+              "href": "/services/jant-ve-lastik-temizligi/#jant-yikama"
+            },
+            {
+              "label": "Fren tozu temizliği",
+              "href": "/services/jant-ve-lastik-temizligi/#fren-tozu-temizligi"
+            },
+            {
+              "label": "Lastik parlatma",
+              "href": "/services/jant-ve-lastik-temizligi/#lastik-parlatma"
+            },
+            {
+              "label": "Davul temizliği",
+              "href": "/services/jant-ve-lastik-temizligi/#davul-temizligi"
+            },
+            {
+              "label": "Bijon temizliği",
+              "href": "/services/jant-ve-lastik-temizligi/#bijon-temizligi"
+            },
+            {
+              "label": "Kurulama",
+              "href": "/services/jant-ve-lastik-temizligi/#kurulama"
+            }
+          ]
+        },
+        {
+          "label": "İç Temizlik",
+          "href": "/services/ic-temizlik/",
+          "children": [
+            {
+              "label": "Vacuum Seats",
+              "href": "/services/ic-temizlik/#vacuum-seats"
+            },
+            {
+              "label": "Carpet Shampoo",
+              "href": "/services/ic-temizlik/#carpet-shampoo"
+            },
+            {
+              "label": "Leather Conditioning",
+              "href": "/services/ic-temizlik/#leather-conditioning"
+            },
+            {
+              "label": "Dashboard Wipe",
+              "href": "/services/ic-temizlik/#dashboard-wipe"
+            },
+            {
+              "label": "Air Vent Cleaning",
+              "href": "/services/ic-temizlik/#air-vent-cleaning"
+            },
+            {
+              "label": "Trunk Cleaning",
+              "href": "/services/ic-temizlik/#trunk-cleaning"
+            }
+          ]
+        },
+        {
+          "label": "Dış El Yıkama",
+          "href": "/services/dis-el-yikama/",
+          "children": [
+            {
+              "label": "Toz alma",
+              "href": "/services/dis-el-yikama/#toz-alma"
+            },
+            {
+              "label": "Ön yıkama",
+              "href": "/services/dis-el-yikama/#on-yikama"
+            },
+            {
+              "label": "Çift kova yıkama",
+              "href": "/services/dis-el-yikama/#cift-kova-yikama"
+            },
+            {
+              "label": "Durulama",
+              "href": "/services/dis-el-yikama/#durulama"
+            },
+            {
+              "label": "Kurulama",
+              "href": "/services/dis-el-yikama/#kurulama"
+            },
+            {
+              "label": "Cam silme",
+              "href": "/services/dis-el-yikama/#cam-silme"
+            }
+          ]
+        },
+        {
+          "label": "Halı ve Paspas Şampuanlama",
+          "href": "/services/hali-ve-paspas-sampuanlama/",
+          "children": [
+            {
+              "label": "Toz alma",
+              "href": "/services/hali-ve-paspas-sampuanlama/#toz-alma"
+            },
+            {
+              "label": "Şampuanlama",
+              "href": "/services/hali-ve-paspas-sampuanlama/#sampuanlama"
+            },
+            {
+              "label": "Fırçalama",
+              "href": "/services/hali-ve-paspas-sampuanlama/#fircalama"
+            },
+            {
+              "label": "Su çekme",
+              "href": "/services/hali-ve-paspas-sampuanlama/#su-cekme"
+            },
+            {
+              "label": "Kurutma",
+              "href": "/services/hali-ve-paspas-sampuanlama/#kurutma"
+            },
+            {
+              "label": "Paspas temizliği",
+              "href": "/services/hali-ve-paspas-sampuanlama/#paspas-temizligi"
+            }
+          ]
+        },
+        {
+          "label": "Seramik Kaplama",
+          "href": "/services/seramik-kaplama/",
+          "children": [
+            {
+              "label": "Yüzey temizliği",
+              "href": "/services/seramik-kaplama/#yuzey-temizligi"
+            },
+            {
+              "label": "Kil uygulaması",
+              "href": "/services/seramik-kaplama/#kil-uygulamasi"
+            },
+            {
+              "label": "Boya düzeltme",
+              "href": "/services/seramik-kaplama/#boya-duzeltme"
+            },
+            {
+              "label": "Seramik uygulama",
+              "href": "/services/seramik-kaplama/#seramik-uygulama"
+            },
+            {
+              "label": "Kürleme süresi",
+              "href": "/services/seramik-kaplama/#kurleme-suresi"
+            },
+            {
+              "label": "Su itme testi",
+              "href": "/services/seramik-kaplama/#su-itme-testi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Bize Ulaşın",
+          "href": "/contact/"
+        },
+        {
+          "label": "Hakkımızda",
+          "href": "/about/"
+        },
+        {
+          "label": "Haberler ve Güncellemeler",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "Tüm İşlemler",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/"
+    },
+    {
+      "label": "Hizmetlerimiz",
+      "href": "/services/"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/"
+    },
+    {
+      "label": "Haberler",
+      "href": "/blog/"
+    },
+    {
+      "label": "Bize Ulaşın",
+      "href": "/contact/"
+    }
+  ]
+}

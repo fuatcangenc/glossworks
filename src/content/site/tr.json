@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "GlossWorks | Başakşehir İstanbul Araç İçi Temizlik",
+    "description": "GlossWorks ile aracınızın içi temizlenir: koltuk, döşeme, tavan ve bagaj temizliği. Başakşehir, İstanbul. Randevu alın.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "Araç içi temizlik",
+    "hours": "Haftanın 7 günü randevu"
+  },
+  "nav": {
+    "emergency": "Araç İçi Temizlik",
+    "repairs": "Derin İç Temizlik",
+    "renovations": "Koltuk Temizliği",
+    "landlords": "Döşeme Temizliği",
+    "commercial": "Tavan ve Bagaj",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm İşlemler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Araç içi temizlik.",
+    "text": "Aracınızın içini temizletmek için randevu alın."
+  },
+  "actions": {
+    "call": "Bize ulaşın",
+    "booking": "Randevu talep et",
+    "viewServices": "Tüm hizmetlerimizi görüntüleyin",
+    "readArticle": "Makaleyi Oku",
+    "viewAllArticles": "Tüm makaleleri görüntüle",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya geri dön",
+    "sendRequest": "İstek gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "GlossWorks.\nİstanbul için.",
+    "text": "Araç içi temizlik. Özenli iç temizlik ve detaylı bakım.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Şu konuda yardım istiyorum",
+    "formValue": "iç-temizlik",
+    "formCta": "Randevu talep et",
+    "features": [
+      {
+        "label": "Randevu ile"
+      },
+      {
+        "label": "Haftanın 7 günü"
+      },
+      {
+        "label": "4 adımda iç temizlik"
+      },
+      {
+        "label": "Tüm iç temizlik tek yerde"
+      }
+    ]
+  },
+  "services": {
+    "label": "İŞLERİMİZ",
+    "title": "Araç içi temizlik hizmetleri",
+    "intro": "Koltuk temizliğinden bagaj düzenine kadar, aracınızın içi için tek ekip.",
+    "explore": "Keşfet",
+    "empty": "Aradığınız hizmeti göremiyor musunuz?",
+    "emptyCta": "Tüm hizmetlerimizi görüntüleyin",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Ne beklenebilir?",
+    "bookTitle": "Randevu alın",
+    "bookText": "Aracınızın iç durumunu anlatın; size uygun randevu saatini paylaşalım."
+  },
+  "emergency": {
+    "title": "Aracınızın içi mi kirlendi? Randevu alın",
+    "text": "Araç içi temizlik için randevu alın. Aracınızın içini birlikte planlayalım.",
+    "textStrong": "Randevu talebinizi gönderin.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "GlossWorks aracı"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşteri yorumları",
+    "intro": "Araç sahiplerinin yorumları.",
+    "introStrong": "Yorumlar",
+    "introAfter": "burada yer alacak.",
+    "items": []
+  },
+  "stats": {
+    "title": "Süreç nasıl işliyor?",
+    "items": [
+      {
+        "value": "7",
+        "text": "Haftanın 7 günü randevu talebi.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "4",
+        "text": "Adımda iç temizlik: tozlama, süpürme, leke temizliği, son dokunuş.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "Başakşehir",
+        "text": "Başakşehir, İstanbul'da araç içi temizlik.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Özenli Temizlik",
+        "note": "Araç içine odaklı"
+      },
+      {
+        "name": "Randevulu Çalışma",
+        "note": "Size uygun saat"
+      },
+      {
+        "name": "Detaylı İç Temizlik",
+        "note": "Koltuk, döşeme, tavan, bagaj"
+      },
+      {
+        "name": "Net İletişim",
+        "note": "Süreç boyunca bilgi"
+      },
+      {
+        "name": "Zamanında Teslim",
+        "note": "Randevu saatine uyum"
+      },
+      {
+        "name": "Başakşehir",
+        "note": "İstanbul"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Başakşehir\nİstanbul",
+    "title": "Hizmet verdiğimiz bölge",
+    "text": "Başlamaya hazır mısınız? Adresinizi girin veya",
+    "linkLabel": "tüm konumları görüntüle",
+    "linkHref": "/locations/",
+    "placeholder": "Adresinizi girin",
+    "cta": "Ulaş",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "GlossWorks aracı ve İstanbul silueti",
+    "badge": "Hizmet bölgesi",
+    "intro": "Başakşehir, İstanbul'da araç içi temizlik.",
+    "areas": "Hizmet alanları",
+    "servicesIn": "{place}'da sunduğumuz hizmetler",
+    "whereWeOffer": "{service}'yi nerede sunuyoruz?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifleri ve yerel ayrıntılar",
+    "all": "Tüm alanları görüntüle",
+    "postcode": "Adresinizi girin",
+    "search": "Ara",
+    "bandTitle": "Başakşehir, İstanbul"
+  },
+  "why": {
+    "eyebrow": "NEDEN GLOSSWORKS?",
+    "title": "Aracınızın içi için yanınızdayız",
+    "items": [
+      {
+        "title": "Kolay Randevu",
+        "text": "Formla randevu talebi gönderin.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Özenli Dokunuş",
+        "text": "Aracınızın iç yüzeylerine dikkatle yaklaşırız.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Detaylı İç Temizlik",
+        "text": "Koltuk, döşeme, tavan ve bagajı ayrı ayrı ele alırız.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Başakşehir'de",
+        "text": "Başakşehir, İstanbul'da araç içi temizlik.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Araç içi temizlik randevusu",
+    "text": "Koltuk, döşeme, tavan ve bagaj temizliği için randevu alın.",
+    "note": "Randevu ile çalışılır.",
+    "cta": "BİLGİ ALIN",
+    "badgeTop": "ARAÇ",
+    "badgeBig": "İÇİ",
+    "badgeBottom": "TEMİZLİK",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "Aracın temizlenmiş iç mekanı"
+  },
+  "blog": {
+    "title": "Araç içi temizlik hakkında",
+    "text": "İpucu mu arıyorsunuz? Araç içi temizlik önerilerimizi okuyun ve GlossWorks ile güncel kalın.",
+    "cta": "Tüm makaleleri görüntüle",
+    "read": "Makaleyi Oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz makale yok."
+  },
+  "finalCta": {
+    "title": "Aracınızın içi için buradayız",
+    "text": "Araç içi temizlik için bize ulaşın. Randevu alın",
+    "textStrong": "randevu talebinizi gönderin.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "GlossWorks müşteri hizmetleri danışmanı aramayı yanıtlıyor"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Araç içi temizlik randevusu alın",
+    "intro": "Aracınızın iç durumunu anlatın. Size uygun randevu saatini paylaşalım.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "Posta kodu",
+      "service": "Hangi konuda yardım istiyorsunuz?",
+      "message": "Bize biraz daha fazlasını anlat",
+      "submit": "İstek gönder",
+      "note": "Bu ayrıntıları yalnızca randevunuzu düzenlemek için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "Randevu talebi gönderin"
+      },
+      {
+        "label": "E-posta",
+        "value": "Formu kullanın"
+      },
+      {
+        "label": "Ofis",
+        "value": "Başakşehir, İstanbul"
+      },
+      {
+        "label": "Saatler",
+        "value": "Randevu ile"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Aracınıza gösterişli iç temizlik",
+    "intro": "GlossWorks, dikkatli el yıkama, derin iç temizlik ve uzun ömürlü boya koruma ile aracınıza showroom parlaklığını geri kazandırır. Başakşehir, İstanbul'da randevuyla geliyoruz; işi bitirip aracınızı temiz teslim ediyoruz.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "GlossWorks ekibinin iç temizlik için hazırlanışı",
+    "values": [
+      {
+        "title": "Tek ekip, tek randevu",
+        "text": "Koltuk, paspas, tavan ve bagaj iç temizliğinin tamamı tek randevuda yapılır; parça parça farklı yerlere gitmeniz gerekmez."
+      },
+      {
+        "title": "Başlamadan önce net fiyat",
+        "text": "Telefonda söylenen fiyat, teslimde de aynıdır. Sürpriz ek ücret yok, işlem sonrası pazarlık yok."
+      },
+      {
+        "title": "Temiz, düzenli, saygılı",
+        "text": "Aracınızın kirliliğine göre örtü serilir, işlem sonrası atıklar toplanır. Aracınızı kendi aracımız gibi özenle ele alırız."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "7",
+        "text": "Haftanın her günü randevu"
+      },
+      {
+        "value": "4",
+        "text": "Adımda iç temizlik"
+      },
+      {
+        "value": "3",
+        "text": "Kontrolde teslim öncesi bakış"
+      },
+      {
+        "value": "1",
+        "text": "Randevuyla tek araç"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "İç temizliğin tüm parçaları tek yerde",
+      "intro": "İç temizlik işini taşerona vermiyoruz; kendi ekibimiz yapıyor. Neyin dahil olduğunu, ne kadar sürdüğünü ve ne zaman gelebileceğimizi görmek için bir parça seçin."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve güncellemeler",
+      "intro": "İşi yapan ekipten araç iç bakımı tavsiyeleri."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "GlossWorks Hakkında",
+      "intro": "Başakşehir'de randevuyla çalışan, odağı iç temizlik olan bir araç bakım ekibi."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, e-posta gönderin veya formu doldurun; en kısa sürede size dönüyoruz."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Bir hizmet, bir rehber veya bir sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "Yerel ekip, yerel bilgi."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "En son haberleri, güncellemeleri ve özel teklifleri almak için kaydolun",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "GlossWorks\nBaşakşehir\nİstanbul",
+    "columns": [
+      {
+        "title": "İç Temizlik Parçaları",
+        "links": [
+          {
+            "label": "Koltuk Yıkama",
+            "href": "/services/koltuk-yikama/"
+          },
+          {
+            "label": "Deri Bakımı",
+            "href": "/services/deri-bakimi/"
+          },
+          {
+            "label": "Cila ve Parlatma",
+            "href": "/services/cila-ve-parlatma/"
+          },
+          {
+            "label": "Boya Koruma",
+            "href": "/services/boya-koruma/"
+          },
+          {
+            "label": "Alt ve Çamurluk Yıkama",
+            "href": "/services/alt-ve-camurluk-yikama/"
+          },
+          {
+            "label": "Havalandırma ve Gösterge Temizliği",
+            "href": "/services/havalandirma-ve-gosterge-temizligi/"
+          },
+          {
+            "label": "Jant ve Lastik Temizliği",
+            "href": "/services/jant-ve-lastik-temizligi/"
+          },
+          {
+            "label": "İç Temizlik",
+            "href": "/services/ic-temizlik/"
+          },
+          {
+            "label": "Dış El Yıkama",
+            "href": "/services/dis-el-yikama/"
+          },
+          {
+            "label": "Halı ve Paspas Şampuanlama",
+            "href": "/services/hali-ve-paspas-sampuanlama/"
+          },
+          {
+            "label": "Seramik Kaplama",
+            "href": "/services/seramik-kaplama/"
+          },
+          {
+            "label": "Tüm hizmetler",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Koltuk Yıkama",
+            "href": "/services/koltuk-yikama/"
+          },
+          {
+            "label": "Deri Bakımı",
+            "href": "/services/deri-bakimi/"
+          },
+          {
+            "label": "Cila ve Parlatma",
+            "href": "/services/cila-ve-parlatma/"
+          },
+          {
+            "label": "Boya Koruma",
+            "href": "/services/boya-koruma/"
+          },
+          {
+            "label": "Alt ve Çamurluk Yıkama",
+            "href": "/services/alt-ve-camurluk-yikama/"
+          },
+          {
+            "label": "Havalandırma ve Gösterge Temizliği",
+            "href": "/services/havalandirma-ve-gosterge-temizligi/"
+          },
+          {
+            "label": "Jant ve Lastik Temizliği",
+            "href": "/services/jant-ve-lastik-temizligi/"
+          },
+          {
+            "label": "İç Temizlik",
+            "href": "/services/ic-temizlik/"
+          },
+          {
+            "label": "Dış El Yıkama",
+            "href": "/services/dis-el-yikama/"
+          },
+          {
+            "label": "Halı ve Paspas Şampuanlama",
+            "href": "/services/hali-ve-paspas-sampuanlama/"
+          },
+          {
+            "label": "Seramik Kaplama",
+            "href": "/services/seramik-kaplama/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize Ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler ve Güncellemeler",
+            "href": "/blog/"
+          },
+          {
+            "label": "Kariyer",
+            "href": "/about/"
+          },
+          {
+            "label": "Fiyatlar",
+            "href": "/contact/"
+          },
+          {
+            "label": "Müşteri Hizmetleri",
+            "href": "/contact/"
+          },
+          {
+            "label": "Araç İç Bakımı",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "GlossWorks | Başakşehir, İstanbul",
+    "network": "Bir kısmı"
+  },
+  "notFound": {
+    "title": "Bu sayfa kaybolmuş",
+    "text": "Aradığınız sayfa burada değil. Taşınmış veya bağlantı güncelliğini kaybetmiş olabilir.",
+    "home": "Ana sayfaya geri dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Aracınızın içi mi dağıldı?",
+      "text": "Arayın, uygun ilk randevuya yerleşelim. Kirin oturmasını beklemeden iç temizliğe başlayalım.",
+      "callLabel": "Acil iç temizlik için bizi arayın",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "GlossWorks danışmanı randevu için telefonla görüşüyor"
+    },
+    "repairs": {
+      "label": "TEMEL HİZMETLER",
+      "cta": "Bir ekip üyesiyle konuş"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "GlossWorks aracınızın içini derinlemesine temizler, gösterişli bir ilk başlangıca kavuşturur. Ekibimiz koltuktan bagaja kadar her parçayı tek randevuda ele alır.",
+      "label": "FAYDALI BAĞLANTILAR",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "GlossWorks ekibi iç temizlik planını görüşüyor"
+    },
+    "allTrades": {
+      "title": "İç temizliğin her parçası tek yerde",
+      "text": "Tek hizmet, dört parça. Aracınızın ihtiyacı olan parçayı seçin.",
+      "cta": "Tüm hizmetlerimizi görüntüleyin"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Bir hizmet, bir rehber veya bir sayfa bulun.",
+    "placeholder": "Hizmetleri ve makaleleri arayın",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Bu aramayla eşleşen hiçbir şey yok. \"Koltuk\" veya \"paspas\" gibi bir parça adı deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Makale"
+  },
+  "tagline": "Başakşehir'de aracınız için güvenilir iç temizlik ekibi.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde iç temizlik",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}

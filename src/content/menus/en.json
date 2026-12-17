@@ -1,0 +1,438 @@
+{
+  "header": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Seat Shampooing",
+          "href": "/services/koltuk-yikama/"
+        },
+        {
+          "label": "Leather Care",
+          "href": "/services/deri-bakimi/"
+        },
+        {
+          "label": "Polish and Buffing",
+          "href": "/services/cila-ve-parlatma/"
+        },
+        {
+          "label": "Paint Protection",
+          "href": "/services/boya-koruma/"
+        },
+        {
+          "label": "Underbody and Wheel Arch Washing",
+          "href": "/services/alt-ve-camurluk-yikama/"
+        },
+        {
+          "label": "Vent and Dashboard Cleaning",
+          "href": "/services/havalandirma-ve-gosterge-temizligi/"
+        },
+        {
+          "label": "Wheel and Tire Cleaning",
+          "href": "/services/jant-ve-lastik-temizligi/"
+        },
+        {
+          "label": "Interior Cleaning",
+          "href": "/services/ic-temizlik/"
+        },
+        {
+          "label": "Exterior Hand Wash",
+          "href": "/services/dis-el-yikama/"
+        },
+        {
+          "label": "Carpet and Mat Shampooing",
+          "href": "/services/hali-ve-paspas-sampuanlama/"
+        },
+        {
+          "label": "Ceramic Coating",
+          "href": "/services/seramik-kaplama/"
+        }
+      ]
+    },
+    {
+      "label": "Repairs & Installations",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Seat Shampooing",
+          "href": "/services/koltuk-yikama/",
+          "children": [
+            {
+              "label": "Vacuuming",
+              "href": "/services/koltuk-yikama/#vacuuming"
+            },
+            {
+              "label": "Stain removal",
+              "href": "/services/koltuk-yikama/#stain-removal"
+            },
+            {
+              "label": "Shampooing",
+              "href": "/services/koltuk-yikama/#shampooing"
+            },
+            {
+              "label": "Water extraction",
+              "href": "/services/koltuk-yikama/#water-extraction"
+            },
+            {
+              "label": "Drying",
+              "href": "/services/koltuk-yikama/#drying"
+            },
+            {
+              "label": "Odour removal",
+              "href": "/services/koltuk-yikama/#odour-removal"
+            }
+          ]
+        },
+        {
+          "label": "Leather Care",
+          "href": "/services/deri-bakimi/",
+          "children": [
+            {
+              "label": "Leather cleaning",
+              "href": "/services/deri-bakimi/#leather-cleaning"
+            },
+            {
+              "label": "Dirt removal",
+              "href": "/services/deri-bakimi/#dirt-removal"
+            },
+            {
+              "label": "Conditioning",
+              "href": "/services/deri-bakimi/#conditioning"
+            },
+            {
+              "label": "Colour protection",
+              "href": "/services/deri-bakimi/#colour-protection"
+            },
+            {
+              "label": "Drying",
+              "href": "/services/deri-bakimi/#drying"
+            },
+            {
+              "label": "Final check",
+              "href": "/services/deri-bakimi/#final-check"
+            }
+          ]
+        },
+        {
+          "label": "Polish and Buffing",
+          "href": "/services/cila-ve-parlatma/",
+          "children": [
+            {
+              "label": "Surface inspection",
+              "href": "/services/cila-ve-parlatma/#surface-inspection"
+            },
+            {
+              "label": "Light scratch check",
+              "href": "/services/cila-ve-parlatma/#light-scratch-check"
+            },
+            {
+              "label": "Machine polishing",
+              "href": "/services/cila-ve-parlatma/#machine-polishing"
+            },
+            {
+              "label": "Hand polishing",
+              "href": "/services/cila-ve-parlatma/#hand-polishing"
+            },
+            {
+              "label": "Buffing",
+              "href": "/services/cila-ve-parlatma/#buffing"
+            },
+            {
+              "label": "Final inspection",
+              "href": "/services/cila-ve-parlatma/#final-inspection"
+            }
+          ]
+        },
+        {
+          "label": "Paint Protection",
+          "href": "/services/boya-koruma/",
+          "children": [
+            {
+              "label": "Surface preparation",
+              "href": "/services/boya-koruma/#surface-preparation"
+            },
+            {
+              "label": "Clay cleaning",
+              "href": "/services/boya-koruma/#clay-cleaning"
+            },
+            {
+              "label": "Protection application",
+              "href": "/services/boya-koruma/#protection-application"
+            },
+            {
+              "label": "Polishing",
+              "href": "/services/boya-koruma/#polishing"
+            },
+            {
+              "label": "Water beading check",
+              "href": "/services/boya-koruma/#water-beading-check"
+            },
+            {
+              "label": "Care advice",
+              "href": "/services/boya-koruma/#care-advice"
+            }
+          ]
+        },
+        {
+          "label": "Underbody and Wheel Arch Washing",
+          "href": "/services/alt-ve-camurluk-yikama/",
+          "children": [
+            {
+              "label": "Wheel arch interior",
+              "href": "/services/alt-ve-camurluk-yikama/#wheel-arch-interior"
+            },
+            {
+              "label": "Underbody rinse",
+              "href": "/services/alt-ve-camurluk-yikama/#underbody-rinse"
+            },
+            {
+              "label": "Salt removal",
+              "href": "/services/alt-ve-camurluk-yikama/#salt-removal"
+            },
+            {
+              "label": "Mud removal",
+              "href": "/services/alt-ve-camurluk-yikama/#mud-removal"
+            },
+            {
+              "label": "Drying",
+              "href": "/services/alt-ve-camurluk-yikama/#drying"
+            },
+            {
+              "label": "Check",
+              "href": "/services/alt-ve-camurluk-yikama/#check"
+            }
+          ]
+        },
+        {
+          "label": "Vent and Dashboard Cleaning",
+          "href": "/services/havalandirma-ve-gosterge-temizligi/",
+          "children": [
+            {
+              "label": "Vent grilles",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#vent-grilles"
+            },
+            {
+              "label": "Dashboard",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#dashboard"
+            },
+            {
+              "label": "Console cleaning",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#console-cleaning"
+            },
+            {
+              "label": "Interior glass",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#interior-glass"
+            },
+            {
+              "label": "Detail brush",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#detail-brush"
+            },
+            {
+              "label": "Air blowing",
+              "href": "/services/havalandirma-ve-gosterge-temizligi/#air-blowing"
+            }
+          ]
+        },
+        {
+          "label": "Wheel and Tire Cleaning",
+          "href": "/services/jant-ve-lastik-temizligi/",
+          "children": [
+            {
+              "label": "Wheel washing",
+              "href": "/services/jant-ve-lastik-temizligi/#wheel-washing"
+            },
+            {
+              "label": "Brake dust removal",
+              "href": "/services/jant-ve-lastik-temizligi/#brake-dust-removal"
+            },
+            {
+              "label": "Tire dressing",
+              "href": "/services/jant-ve-lastik-temizligi/#tire-dressing"
+            },
+            {
+              "label": "Wheel barrel cleaning",
+              "href": "/services/jant-ve-lastik-temizligi/#wheel-barrel-cleaning"
+            },
+            {
+              "label": "Lug nut cleaning",
+              "href": "/services/jant-ve-lastik-temizligi/#lug-nut-cleaning"
+            },
+            {
+              "label": "Drying",
+              "href": "/services/jant-ve-lastik-temizligi/#drying"
+            }
+          ]
+        },
+        {
+          "label": "Interior Cleaning",
+          "href": "/services/ic-temizlik/",
+          "children": [
+            {
+              "label": "Vacuum Seats",
+              "href": "/services/ic-temizlik/#vacuum-seats"
+            },
+            {
+              "label": "Carpet Shampoo",
+              "href": "/services/ic-temizlik/#carpet-shampoo"
+            },
+            {
+              "label": "Leather Conditioning",
+              "href": "/services/ic-temizlik/#leather-conditioning"
+            },
+            {
+              "label": "Dashboard Wipe",
+              "href": "/services/ic-temizlik/#dashboard-wipe"
+            },
+            {
+              "label": "Air Vent Cleaning",
+              "href": "/services/ic-temizlik/#air-vent-cleaning"
+            },
+            {
+              "label": "Trunk Cleaning",
+              "href": "/services/ic-temizlik/#trunk-cleaning"
+            }
+          ]
+        },
+        {
+          "label": "Exterior Hand Wash",
+          "href": "/services/dis-el-yikama/",
+          "children": [
+            {
+              "label": "Dust removal",
+              "href": "/services/dis-el-yikama/#dust-removal"
+            },
+            {
+              "label": "Pre-wash",
+              "href": "/services/dis-el-yikama/#pre-wash"
+            },
+            {
+              "label": "Two-bucket wash",
+              "href": "/services/dis-el-yikama/#two-bucket-wash"
+            },
+            {
+              "label": "Rinsing",
+              "href": "/services/dis-el-yikama/#rinsing"
+            },
+            {
+              "label": "Drying",
+              "href": "/services/dis-el-yikama/#drying"
+            },
+            {
+              "label": "Glass wipe",
+              "href": "/services/dis-el-yikama/#glass-wipe"
+            }
+          ]
+        },
+        {
+          "label": "Carpet and Mat Shampooing",
+          "href": "/services/hali-ve-paspas-sampuanlama/",
+          "children": [
+            {
+              "label": "Dust removal",
+              "href": "/services/hali-ve-paspas-sampuanlama/#dust-removal"
+            },
+            {
+              "label": "Shampooing",
+              "href": "/services/hali-ve-paspas-sampuanlama/#shampooing"
+            },
+            {
+              "label": "Brushing",
+              "href": "/services/hali-ve-paspas-sampuanlama/#brushing"
+            },
+            {
+              "label": "Water extraction",
+              "href": "/services/hali-ve-paspas-sampuanlama/#water-extraction"
+            },
+            {
+              "label": "Drying",
+              "href": "/services/hali-ve-paspas-sampuanlama/#drying"
+            },
+            {
+              "label": "Mat cleaning",
+              "href": "/services/hali-ve-paspas-sampuanlama/#mat-cleaning"
+            }
+          ]
+        },
+        {
+          "label": "Ceramic Coating",
+          "href": "/services/seramik-kaplama/",
+          "children": [
+            {
+              "label": "Surface cleaning",
+              "href": "/services/seramik-kaplama/#surface-cleaning"
+            },
+            {
+              "label": "Clay treatment",
+              "href": "/services/seramik-kaplama/#clay-treatment"
+            },
+            {
+              "label": "Paint correction",
+              "href": "/services/seramik-kaplama/#paint-correction"
+            },
+            {
+              "label": "Ceramic application",
+              "href": "/services/seramik-kaplama/#ceramic-application"
+            },
+            {
+              "label": "Curing time",
+              "href": "/services/seramik-kaplama/#curing-time"
+            },
+            {
+              "label": "Water beading test",
+              "href": "/services/seramik-kaplama/#water-beading-test"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "About us",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Contact Us",
+          "href": "/contact/"
+        },
+        {
+          "label": "About Us",
+          "href": "/about/"
+        },
+        {
+          "label": "News & Updates",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "All Trades",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/"
+    },
+    {
+      "label": "Our Services",
+      "href": "/services/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "News",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/"
+    }
+  ]
+}

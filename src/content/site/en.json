@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "GlossWorks | Car Interior Cleaning in Basaksehir, Istanbul",
+    "description": "GlossWorks cleans car interiors in Basaksehir, Istanbul. Hand cleaning for seats, carpets, mats, dashboard, trim and boot. Book a clean by appointment.",
+    "locale": "en"
+  },
+  "topbar": {
+    "notice": "Interior cleaning in Basaksehir",
+    "hours": "By appointment"
+  },
+  "nav": {
+    "emergency": "Interior Cleaning",
+    "repairs": "Seats & Upholstery",
+    "renovations": "Carpets & Mats",
+    "landlords": "Dashboard & Trim",
+    "commercial": "Boot & Cargo",
+    "about": "About us",
+    "allTrades": "All Services",
+    "openMenu": "Open menu",
+    "primary": "Primary"
+  },
+  "promo": {
+    "strong": "Book an interior clean.",
+    "text": "Tell us about your car and we'll confirm a time"
+  },
+  "actions": {
+    "call": "Call us",
+    "booking": "Request a booking",
+    "viewServices": "View all our services",
+    "readArticle": "Read Article",
+    "viewAllArticles": "View all articles",
+    "subscribe": "Subscribe",
+    "contact": "Contact us",
+    "backHome": "Back to the home page",
+    "sendRequest": "Send request",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "GlossWorks.\nInterior cleaning in Istanbul.",
+    "text": "Seats, carpets, mats, dashboard, trim and boot, cleaned by hand.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "I need help with",
+    "formValue": "interior cleaning",
+    "formCta": "Request a booking",
+    "features": [
+      {
+        "label": "Hand Interior Cleaning"
+      },
+      {
+        "label": "Seats, Carpets & Mats"
+      },
+      {
+        "label": "Dashboard & Trim"
+      },
+      {
+        "label": "Basaksehir, Istanbul"
+      }
+    ]
+  },
+  "services": {
+    "label": "WHAT WE CLEAN",
+    "title": "Interior cleaning, part by part",
+    "intro": "One careful clean for the inside of your car, from seats and carpets to dashboard and trim.",
+    "explore": "Explore",
+    "empty": "Not sure what your car needs?",
+    "emptyCta": "Ask us",
+    "badge": "Service",
+    "whatWeDo": "What we do",
+    "whatToExpect": "What to expect",
+    "bookTitle": "Book a clean",
+    "bookText": "Tell us about your car and we'll confirm a time."
+  },
+  "emergency": {
+    "title": "Ready to refresh\nyour car's interior?",
+    "text": "Tell us about your car and we'll confirm a slot. Message us to",
+    "textStrong": "book a clean.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "A clean car interior ready for collection"
+  },
+  "testimonials": {
+    "label": "REVIEWS",
+    "title": "What our customers say...",
+    "intro": "Real reviews from real customers, coming soon.",
+    "introStrong": "",
+    "introAfter": "",
+    "items": []
+  },
+  "stats": {
+    "title": "How an interior clean works...",
+    "items": [
+      {
+        "value": "01",
+        "text": "Tell us about your car and what needs attention.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "02",
+        "text": "We clean the interior by hand, part by part.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "03",
+        "text": "You check the finish before we wrap up.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Seats",
+        "note": "Hand\ncleaned"
+      },
+      {
+        "name": "Carpets",
+        "note": "Vacuumed"
+      },
+      {
+        "name": "Mats",
+        "note": "Cleaned"
+      },
+      {
+        "name": "Dashboard",
+        "note": "Wiped down"
+      },
+      {
+        "name": "Trim",
+        "note": "Detailed"
+      },
+      {
+        "name": "Boot",
+        "note": "Cleared out"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Basaksehir\nIstanbul",
+    "title": "Where we work",
+    "text": "Ready to book? Send us your area or",
+    "linkLabel": "view all locations",
+    "linkHref": "/locations/",
+    "placeholder": "Enter your area",
+    "cta": "Search",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "GlossWorks car interior cleaning in Basaksehir, Istanbul",
+    "badge": "Service area",
+    "intro": "We clean car interiors in Basaksehir, Istanbul. Tell us where you are and we'll confirm whether we can come to you.",
+    "areas": "Service areas",
+    "servicesIn": "Services we offer in {place}",
+    "whereWeOffer": "Where we offer {service}",
+    "faq": "Frequently asked questions",
+    "directions": "Directions & local details",
+    "all": "View all areas",
+    "postcode": "Enter your area",
+    "search": "Search",
+    "bandTitle": "Serving Basaksehir, Istanbul"
+  },
+  "why": {
+    "eyebrow": "WHY GLOSSWORKS",
+    "title": "Careful work, inside your car",
+    "items": [
+      {
+        "title": "Deep Interior Clean",
+        "text": "Seats, carpets, mats, dashboard and trim, cleaned by hand.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Seats & Upholstery",
+        "text": "Fabric and leather seats cleaned and refreshed.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Carpets & Mats",
+        "text": "Carpets, mats and footwells cleaned and vacuumed.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Trim & Dashboard",
+        "text": "Dust and grime removed from dash, doors and consoles.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Deep interior cleaning for your car",
+    "text": "We clean seats, carpets, mats, dashboard and trim by hand, then check the finish with you.",
+    "note": "Tell us about your car when you book.",
+    "cta": "FIND OUT MORE",
+    "badgeTop": "INTERIOR",
+    "badgeBig": "DEEP",
+    "badgeBottom": "CLEAN",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "A freshly cleaned car interior"
+  },
+  "blog": {
+    "title": "Car care tips and updates",
+    "text": "Read our tips for keeping your car interior fresh between cleans, and keep up to date with GlossWorks.",
+    "cta": "View all articles",
+    "read": "Read Article",
+    "readTime": "min read",
+    "empty": "No articles yet."
+  },
+  "finalCta": {
+    "title": "Ready for a cleaner interior?",
+    "text": "Tell us about your car and what needs attention. Message us to",
+    "textStrong": "book a clean.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "A GlossWorks team member taking a booking"
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Book an interior clean",
+    "intro": "Tell us about your car and what needs cleaning. We'll confirm a time that works.",
+    "form": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "postcode": "Your area",
+      "service": "What needs cleaning?",
+      "message": "Tell us a little more",
+      "submit": "Send request",
+      "note": "We only use these details to arrange your clean."
+    },
+    "details": [
+      {
+        "label": "Phone",
+        "value": "Request a callback"
+      },
+      {
+        "label": "Email",
+        "value": "Use the form above"
+      },
+      {
+        "label": "Office",
+        "value": "Basaksehir, Istanbul"
+      },
+      {
+        "label": "Hours",
+        "value": "By appointment"
+      }
+    ]
+  },
+  "about": {
+    "label": "ABOUT US",
+    "title": "About GlossWorks",
+    "intro": "GlossWorks brings showroom shine back to your car with careful, deep interior cleaning. We clean by hand, take care around trim and controls, and leave your interior looking fresh.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "GlossWorks car interior cleaning in Basaksehir",
+    "values": [
+      {
+        "title": "Interior cleaning only",
+        "text": "Seats, carpets, mats, dashboard, door panels and boot, all cleaned as part of one service."
+      },
+      {
+        "title": "Careful hand work",
+        "text": "We clean by hand and take care around trim, screens and controls, so your car comes back looking fresh."
+      },
+      {
+        "title": "Clear and tidy",
+        "text": "We keep the job focused on your interior and leave your car clean and ready to drive."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "7",
+        "text": "Days a week booking calls"
+      },
+      {
+        "value": "4",
+        "text": "Simple steps: book, clean, check, hand back"
+      },
+      {
+        "value": "1",
+        "text": "Service: interior cleaning"
+      },
+      {
+        "value": "3",
+        "text": "Key parts: seats, carpets, dashboard"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "OUR SERVICES",
+      "title": "Interior cleaning, done properly",
+      "intro": "Every interior clean is done by hand. Pick a part to see what is covered and how to book."
+    },
+    "blog": {
+      "label": "NEWS",
+      "title": "Car care news and updates",
+      "intro": "Interior cleaning advice from the people who do the work."
+    },
+    "about": {
+      "label": "ABOUT US",
+      "title": "About GlossWorks",
+      "intro": "A Basaksehir car care team built on careful interior cleaning."
+    },
+    "contact": {
+      "label": "CONTACT",
+      "title": "Contact us",
+      "intro": "Call, email or send the form and we will get back to you."
+    },
+    "search": {
+      "label": "SEARCH",
+      "title": "Search",
+      "intro": "Find an interior cleaning part or a page."
+    },
+    "locations": {
+      "label": "SERVICE AREAS",
+      "title": "Areas we serve",
+      "intro": "Car interior cleaning in Basaksehir, Istanbul."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Sign up for interior cleaning news and updates",
+    "emailPlaceholder": "Email address",
+    "subscribe": "Subscribe",
+    "address": "GlossWorks\nBasaksehir\nIstanbul",
+    "columns": [
+      {
+        "title": "Quick Interior Clean",
+        "links": [
+          {
+            "label": "Seat Shampooing",
+            "href": "/services/koltuk-yikama/"
+          },
+          {
+            "label": "Leather Care",
+            "href": "/services/deri-bakimi/"
+          },
+          {
+            "label": "Polish and Buffing",
+            "href": "/services/cila-ve-parlatma/"
+          },
+          {
+            "label": "Paint Protection",
+            "href": "/services/boya-koruma/"
+          },
+          {
+            "label": "Underbody and Wheel Arch Washing",
+            "href": "/services/alt-ve-camurluk-yikama/"
+          },
+          {
+            "label": "Vent and Dashboard Cleaning",
+            "href": "/services/havalandirma-ve-gosterge-temizligi/"
+          },
+          {
+            "label": "Wheel and Tire Cleaning",
+            "href": "/services/jant-ve-lastik-temizligi/"
+          },
+          {
+            "label": "Interior Cleaning",
+            "href": "/services/ic-temizlik/"
+          },
+          {
+            "label": "Exterior Hand Wash",
+            "href": "/services/dis-el-yikama/"
+          },
+          {
+            "label": "Carpet and Mat Shampooing",
+            "href": "/services/hali-ve-paspas-sampuanlama/"
+          },
+          {
+            "label": "Ceramic Coating",
+            "href": "/services/seramik-kaplama/"
+          },
+          {
+            "label": "All Interior Cleaning",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Our Services",
+        "links": [
+          {
+            "label": "Seat Shampooing",
+            "href": "/services/koltuk-yikama/"
+          },
+          {
+            "label": "Leather Care",
+            "href": "/services/deri-bakimi/"
+          },
+          {
+            "label": "Polish and Buffing",
+            "href": "/services/cila-ve-parlatma/"
+          },
+          {
+            "label": "Paint Protection",
+            "href": "/services/boya-koruma/"
+          },
+          {
+            "label": "Underbody and Wheel Arch Washing",
+            "href": "/services/alt-ve-camurluk-yikama/"
+          },
+          {
+            "label": "Vent and Dashboard Cleaning",
+            "href": "/services/havalandirma-ve-gosterge-temizligi/"
+          },
+          {
+            "label": "Wheel and Tire Cleaning",
+            "href": "/services/jant-ve-lastik-temizligi/"
+          },
+          {
+            "label": "Interior Cleaning",
+            "href": "/services/ic-temizlik/"
+          },
+          {
+            "label": "Exterior Hand Wash",
+            "href": "/services/dis-el-yikama/"
+          },
+          {
+            "label": "Carpet and Mat Shampooing",
+            "href": "/services/hali-ve-paspas-sampuanlama/"
+          },
+          {
+            "label": "Ceramic Coating",
+            "href": "/services/seramik-kaplama/"
+          }
+        ]
+      },
+      {
+        "title": "Useful Links",
+        "links": [
+          {
+            "label": "Contact Us",
+            "href": "/contact/"
+          },
+          {
+            "label": "About Us",
+            "href": "/about/"
+          },
+          {
+            "label": "News and Updates",
+            "href": "/blog/"
+          },
+          {
+            "label": "Work With Us",
+            "href": "/about/"
+          },
+          {
+            "label": "Ask for Details",
+            "href": "/contact/"
+          },
+          {
+            "label": "Customer Care",
+            "href": "/contact/"
+          },
+          {
+            "label": "Business Enquiries",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "All rights reserved.",
+    "company": "GlossWorks | Basaksehir, Istanbul",
+    "network": "GlossWorks"
+  },
+  "notFound": {
+    "title": "This page needs a clean",
+    "text": "The page you were looking for is not here. It may have moved, or the link may be out of date.",
+    "home": "Back to the home page"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Interior looking tired?",
+      "text": "Book an interior clean to refresh your car inside. Careful hand cleaning for seats, carpets, dashboard and boot.",
+      "callLabel": "Call to Book Interior Cleaning",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "GlossWorks team member ready to clean a car interior"
+    },
+    "repairs": {
+      "label": "CORE SERVICES",
+      "cta": "Ask about interior cleaning"
+    },
+    "about": {
+      "title": "About us",
+      "text": "GlossWorks brings showroom shine back to your car with careful, deep interior cleaning in Basaksehir.",
+      "label": "USEFUL LINKS",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "GlossWorks car interior cleaning in Basaksehir"
+    },
+    "allTrades": {
+      "title": "Interior cleaning, part by part",
+      "text": "One service, every part of your car inside. Pick what you need.",
+      "cta": "View all interior cleaning"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "intro": "Find an interior cleaning part or a page.",
+    "placeholder": "Search interior cleaning",
+    "label": "Search the site",
+    "cta": "Search",
+    "empty": "Nothing matched. Try a part like “seats” or “carpets”.",
+    "kindService": "Service",
+    "kindArticle": "Article"
+  },
+  "tagline": "Car interior cleaning in Basaksehir, Istanbul.",
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "allOurServices": "All our services",
+    "repairsIn": "Interior cleaning in {place}",
+    "inPlace": "in {place}",
+    "allOf": "All {service}",
+    "somethingElse": "Something else",
+    "prevReviews": "Previous",
+    "nextReviews": "Next",
+    "rating": "{rating} out of 5",
+    "serviceIn": "{service} in {place}"
+  }
+}
