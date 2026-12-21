@@ -7,7 +7,6 @@ category: "Boya koruma"
 readingTime: "6 dakikalık okuma"
 image: "/repair/blog-3.webp"
 ---
-
 Boya koruma tek seferlik bir iş değildir. Uygulanan ürün, yüzey hazırlığı ve yıkama alışkanlığı korumanın ne kadar işe yarayacağını belirler. Korumanın zayıfladığını gösteren işaretler vardır.
 
 ## Su itişinin azalması
@@ -31,3 +30,6 @@ Sert fırça, bulaşık deterjanı ve kirli bez korumayı hızla zayıflatır. E
 Su itişi belirgin azaldıysa, matlaşma arttıysa veya yüzey sürekli kir tutuyorsa yenileme düşünülebilir. Aracın boyasını görmeden karar vermek doğru olmaz; önce yüzeyi kontrol etmek gerekir.
 
 GlossWorks olarak boya koruma öncesi yüzeyi kontrol eder, uygun bakımı ve yıkama önerisini paylaşırız.
+
+- <span style="color: #ca8a04;">dsadas</span>
+-
