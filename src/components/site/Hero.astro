@@ -67,7 +67,7 @@ const [lineOne, lineTwo] = hero.title.split("\n");
           <Select name="service" defaultValue={services[0]?.slug} class="min-w-0 flex-1">
             <SelectTrigger
               aria-labelledby="hero-service-label"
-              class="h-10 w-full justify-between gap-2 rounded-none border-0 bg-transparent px-0 py-0 text-[17px] font-semibold text-brand shadow-none focus-visible:ring-0 lg:text-[18px] [&_svg]:size-5 [&_svg]:text-muted"
+              class="h-10 w-full justify-between gap-2 rounded-none border-0 bg-transparent px-0 py-0 text-[17px] font-semibold text-navy shadow-none focus-visible:ring-0 lg:text-[18px] [&_svg]:size-5 [&_svg]:text-muted"
             >
               <SelectValue placeholder={hero.formValue} />
             </SelectTrigger>
@@ -89,7 +89,7 @@ const [lineOne, lineTwo] = hero.title.split("\n");
         <div class="hidden h-9 w-px shrink-0 bg-hairline lg:block"></div>
         <Button
           type="submit"
-          class="h-[52px] shrink-0 rounded-full bg-brand px-7 text-[16px] font-semibold text-white shadow-none transition-colors hover:bg-brand-dark lg:ml-1.5 lg:h-[56px]"
+          class="h-[52px] shrink-0 rounded-full bg-brand-dark px-7 text-[16px] font-semibold text-white shadow-none transition-colors hover:bg-brand lg:ml-1.5 lg:h-[56px]"
         >
           {hero.formCta}
         </Button>
