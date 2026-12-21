@@ -1,0 +1,35 @@
+---
+// Added by Gitupcms: loads the edit bar on the live site when an edit token is present. Renders nothing.
+---
+<script is:inline>
+(() => {
+  const KEY = "gitupcms-edit";
+  const APP = "https://app.gitupcms.com";
+  let url;
+  try { url = new URL(location.href); } catch { url = null; }
+  const incoming = url ? url.searchParams.get("gitupcms_edit") : null;
+  if (incoming) {
+    try { localStorage.setItem(KEY, incoming); } catch {}
+    url.searchParams.delete("gitupcms_edit");
+    history.replaceState(history.state, "", (url.pathname || "/") + url.search + url.hash);
+  }
+  let token = null;
+  try { token = localStorage.getItem(KEY); } catch {}
+  if (!token) return;
+  const value = token.split(".")[0] || "";
+  let payload = null;
+  try {
+    const b64 = value.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - (value.length % 4)) % 4);
+    payload = JSON.parse(atob(b64));
+  } catch {}
+  if (!payload || typeof payload.exp !== "number" || !Number.isFinite(payload.exp) || payload.exp * 1000 <= Date.now()) {
+    try { localStorage.removeItem(KEY); } catch {}
+    return;
+  }
+  const lang = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
+  const script = document.createElement("script");
+  script.src = APP + "/edit-bar.js?lang=" + encodeURIComponent(lang);
+  script.defer = true;
+  document.head.appendChild(script);
+})();
+</script>
