@@ -72,7 +72,7 @@
     "bookText": "Aracınızın iç durumunu anlatın; size uygun randevu saatini paylaşalım."
   },
   "emergency": {
-    "title": "Aracınızın içi mi kirlendi? Randevu alın",
+    "title": "Aracınızın içi mi kirlendi? Randevu alınız",
     "text": "Araç içi temizlik için randevu alın. Aracınızın içini birlikte planlayalım.",
     "textStrong": "Randevu talebinizi gönderin.",
     "image": "/repair/cta-van.webp",
