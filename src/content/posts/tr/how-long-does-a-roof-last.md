@@ -31,6 +31,11 @@ Su itişi belirgin azaldıysa, matlaşma arttıysa veya yüzey sürekli kir tutu
 
 GlossWorks olarak boya koruma öncesi yüzeyi kontrol eder, uygun bakımı ve yıkama önerisini paylaşırız.
 
-- <span style="color: #ca8a04;">dsadas</span>
-
 ![](../../../assets/emdash-landing.png)
+
+- <span class="text-[#ca8a04]">dsadas</span>
+
+| bugün | hafta | son |
+| --- | --- | --- |
+| dsa | dsa | dsad |
+| ds | dsds | fdsfds |
