@@ -47,6 +47,8 @@ const searchExcluded = (await pageSettings(Astro.routePattern))?.search?.exclude
       locale={tag(locale).replace("-", "_")}
     />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/font/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/font/figtree-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
     <Hreflang translated={hreflang} />
   </head>
   <body
